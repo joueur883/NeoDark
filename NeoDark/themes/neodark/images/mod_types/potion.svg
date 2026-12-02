@@ -39,12 +39,16 @@
        id="linearGradient3"
        inkscape:collect="always">
       <stop
-         style="stop-color:#ff46ff;stop-opacity:1;"
+         style="stop-color:#fb6dff;stop-opacity:1;"
          offset="0"
          id="stop4" />
       <stop
-         style="stop-color:#effb00;stop-opacity:0.00079618;"
-         offset="0.6475119"
+         style="stop-color:#fbd500;stop-opacity:0.60784316;"
+         offset="0.44339758"
+         id="stop1" />
+      <stop
+         style="stop-color:#fbfb00;stop-opacity:0;"
+         offset="1"
          id="stop5" />
     </linearGradient>
     <radialGradient
@@ -73,10 +77,10 @@
        inkscape:collect="always"
        xlink:href="#linearGradient3"
        id="linearGradient5"
-       x1="10.862842"
-       y1="13.784687"
-       x2="6.5656033"
-       y2="3.1486485"
+       x1="8.5140495"
+       y1="14.198845"
+       x2="8.9143944"
+       y2="2.734493"
        gradientUnits="userSpaceOnUse" />
   </defs>
   <g

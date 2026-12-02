@@ -8,7 +8,7 @@ background: var(--backgroundColor);
 
 .blocklySvg {
     background-color: var(--backgroundColor) !important;
-    background-image: url("november2026_darker.png");
+    background-image: url("december2026_darker.png");
     background-size: cover;
     background-repeat: no-repeat;
 }
