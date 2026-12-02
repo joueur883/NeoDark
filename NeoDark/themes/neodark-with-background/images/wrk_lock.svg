@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="45"
+   height="45"
+   viewBox="0 0 11.90625 11.90625"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="wrk_lock.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="11.313709"
+     inkscape:cx="3.4029512"
+     inkscape:cy="21.699338"
+     inkscape:window-width="1920"
+     inkscape:window-height="1020"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:none;stroke:#231f20;stroke-width:0.52916667;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       id="rect1"
+       width="5.8834925"
+       height="4.9714737"
+       x="3.0030208"
+       y="4.7456827"
+       ry="0.25270522" />
+    <path
+       id="path2"
+       style="fill:none;fill-opacity:1;stroke:#231f20;stroke-width:0.52916667;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 5.9096,2.4738542 a 1.8631405,1.8631405 0 0 0 -1.8628703,1.86287 1.8631405,1.8631405 0 0 0 0.045021,0.4076905 H 7.727949 A 1.8631405,1.8631405 0 0 0 7.77297,4.3367242 1.8631405,1.8631405 0 0 0 5.9096,2.4738542 Z" />
+    <path
+       style="fill:#231f20;fill-opacity:1;stroke:#231f20;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="M 3.8629168,5.8208335 H 8.0256397"
+       id="path3" />
+    <path
+       style="fill:#231f20;fill-opacity:1;stroke:#231f20;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="M 3.8629168,7.2231252 H 8.0256397"
+       id="path4" />
+    <path
+       style="fill:#231f20;fill-opacity:1;stroke:#231f20;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="M 3.8629168,8.5460418 H 8.0256397"
+       id="path5" />
+  </g>
+</svg>
